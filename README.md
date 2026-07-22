@@ -2,7 +2,7 @@
 
 ### Exploratory Data Analysis (EDA) using Microsoft Excel
 
-[📄 Project Context](https://github.com/FranPaez/dataset-pokemon/blob/main/Project%20Context.docx) •
+[📄 Project Context](https://github.com/FranPaez/dataset-pokemon/blob/main/Project%20Context.pdf) •
 [📊 Excel Workbook](https://github.com/FranPaez/dataset-pokemon/blob/main/Dataset%20pokemon.xlsx) •
 [🌐 Portfolio](https://franpaez.github.io/portfolio/) •
 
